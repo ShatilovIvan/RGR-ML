@@ -4,6 +4,6 @@ numpy
 scikit-learn
 xgboost
 catboost
-tensorflow
+tf-nighlty
 matplotlib
 seaborn
